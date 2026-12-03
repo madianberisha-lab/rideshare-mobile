@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { gjejUdhetimin } from "@/lib/udhetimet";
 import Vendndodhja from "@/components/Vendndodhja";
+import DetajetAutomatike from "@/components/DetajetAutomatike";
 
 export const dynamic = "force-dynamic";
 
@@ -66,30 +67,8 @@ export default async function Detajet({
                 {udhetim.vendtakimi}
               </p>
             </div>
-
-            <div className="rounded-xl bg-gray-50 p-4">
-              <p className="text-sm text-gray-500">Vende te lira</p>
-              <p className="mt-1 text-lg font-semibold text-gray-900">
-                {udhetim.vende}
-              </p>
-            </div>
+            <DetajetAutomatike udhetimiId={Number(id)} vende={udhetim.vende} />
           </div>
-
-          {udhetim.vende > 0 ? (
-            <Link
-              href={`/udhetimi/${id}/kerkesa`}
-              className="mt-6 inline-flex w-full justify-center rounded-xl bg-blue-700 px-5 py-3 font-semibold text-white hover:bg-blue-800"
-            >
-              Kerko vend
-            </Link>
-          ) : (
-            <button
-              className="mt-6 w-full cursor-not-allowed rounded-xl bg-gray-300 px-5 py-3 font-semibold text-gray-600"
-              disabled
-            >
-              Nuk ka vende te lira
-            </button>
-          )}
         </section>
 
         <Vendndodhja />
