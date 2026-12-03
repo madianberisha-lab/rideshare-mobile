@@ -149,5 +149,12 @@ npm run build perfundoi me sukses.] Skedarët kryesorë, rruga e leximit të gje
 
 
 \## Pas dorëzimit të parë — përditëso më vonë
+Rezultati i kontrollit automatik: 2/2 kontrolle teknike kaluan.
+
+Commit-i i kontrolluar: c7feecf5080d576ac7ff75ab7a9d50bef8e550ad.
+
+Raporti java-10.md u gjet dhe projekti Next.js u kontrollua per pranine e package.json dhe komandave dev dhe build.
+
+Kontrolli automatik nuk e ekzekutoi aplikacionin. Funksionalitetet u testuan manualisht ne shfletues.
 
 Ky seksion mund të mbetet kështu në dorëzimin e parë. Pasi të marrësh përgjigjen, shto linkun e Issue-t, commit-in e kontrolluar dhe çfarë kaloi ose duhet korrigjuar. 2/2 teknikisht nuk provon funksionimin e aplikacionit.
